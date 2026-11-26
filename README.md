@@ -7,7 +7,7 @@ Microsoft Excel  | Data Cleaning | PivotTables | Interactive Dashboard
 
 ## Full Write-Up
 
-For a more detailed walkthrough, from data profiling and cleaning to analysis, findings, and recommendations, read the full project documentation on Notion: **[View the Notion write-up]([your-notion-link-here](https://app.notion.com/p/Orders-Dataset-Business-Performance-Analysis-40208dd46c3e80cea7ccff803bb14660?source=copy_link))**
+For a more detailed walkthrough, from data profiling and cleaning to analysis, findings, and recommendations, read the full project documentation on Notion: **[Orders Dataset: Business Performance Analysis](https://app.notion.com/p/Orders-Dataset-Business-Performance-Analysis-40208dd46c3e80cea7ccff803bb14660?source=copy_link)**
 
 ## Datasets
 
