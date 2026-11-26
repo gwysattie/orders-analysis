@@ -1,0 +1,21 @@
+product_id,product_name,product_category,manufacturing_city,size,color,list_price,unit_cost,product_subcategory,sku,brand,supplier_id,launch_date,active_status,reorder_level,warranty_months
+410605,Ergonomic Office Chair,Furniture,Quezon City,Large,Black,8490.0,4720.0,Seating,SKU-816487,VoltEdge,93713,2024-03-16,Active,51,24
+476374,Mesh Task Chair,Furniture,Cebu City,Medium,Gray,5290.0,2810.0,Seating,SKU-366157,Everyday Co.,84585,2024-06-09,Active,8,12
+488844,Standing Desk,Furniture,Mandaue City,Large,Oak,12990.0,7650.0,Desks,SKU-653680,Northline,71651,2023-02-04,Active,46,12
+503682,Compact Study Desk,Furniture,Manila,Medium,White,4590.0,2380.0,Desks,SKU-503682,VoltEdge,88134,2023-11-19,Active,58,12
+506736,LED Desk Lamp,Electronics,Pasig City,Small,White,1290.0,510.0,Lighting,SKU-748286,Northline,79951,2023-05-14,Active,28,0
+517596,Wireless Mouse,Electronics,Cebu City,Small,Black,890.0,330.0,Accessories,SKU-144166,Everyday Co.,84515,2025-03-16,Active,51,18
+564009,Mechanical Keyboard,Electronics,Makati,Medium,Black,1840.0,1710.0,Accessories,SKU-555226,Everyday Co.,89385,2022-10-30,Active,56,24
+617643,27-inch Monitor,Electronics,Taipei,Large,Black,10990.0,6980.0,Displays,SKU-253586,Trailmark,97966,2022-07-22,Active,41,24
+653976,USB-C Docking Hub,Electronics,Shenzhen,Small,Silver,2790.0,1320.0,Accessories,SKU-266490,VoltEdge,88721,2022-08-31,Active,64,0
+660908,Noise-Cancelling Headphones,Electronics,Shenzhen,Medium,Navy,5990.0,2833.98,Audio,SKU-937163,Trailmark,77582,2022-01-05,Active,11,12
+661641,Insulated Water Bottle,Home & Living,Iloilo City,Medium,Blue,690.0,210.0,Drinkware,SKU-759013,VoltEdge,99601,2023-03-04,Active,15,6
+669954,Ceramic Dinner Set,Home & Living,Bacolod City,Large,Cream,1890.0,920.0,Kitchen,SKU-550238,Everyday Co.,86972,2025-03-12,Active,58,3
+674197,Cotton Bedsheet Set,Home & Living,Davao City,Large,Sage,2290.0,1080.0,Bedding,SKU-511792,Everyday Co.,81760,2024-08-15,Active,49,6
+690671,Air Purifier,Home Appliances,Unknown,Large,White,7490.0,4260.0,Air Care,SKU-823223,Haven & Home,94726,2022-10-18,Active,13,3
+710612,Electric Kettle,Home Appliances,Cavite,Medium,Stainless Steel,1590.0,740.0,Kitchen Appliances,SKU-843232,Haven & Home,96515,2023-11-02,Discontinued,13,12
+729546,Blender,Home Appliances,Cebu City,Medium,Red,2490.0,1260.0,Kitchen Appliances,SKU-583990,VoltEdge,90171,2024-05-16,Active,62,18
+753099,Yoga Mat,Sports & Outdoors,Antipolo,Large,Purple,990.0,390.0,Fitness,SKU-448541,VoltEdge,72797,2024-02-07,Active,37,3
+857823,Resistance Band Set,Sports & Outdoors,Cagayan de Oro,Small,Multicolor,590.0,190.0,Fitness,SKU-135010,Forma,74066,2025-01-30,Discontinued,28,24
+981751,Travel Backpack,Bags & Travel,Marikina,Large,Olive,2790.0,1240.0,Bags,SKU-869337,Trailmark,95057,2024-02-05,Active,29,18
+982196,Packing Cube Set,Bags & Travel,Mandaue City,Medium,Gray,790.0,280.0,Travel Accessories,SKU-453138,Northline,82903,2025-04-10,Active,19,0
