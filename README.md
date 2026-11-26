@@ -2,6 +2,13 @@
 
 An end-to-end data analytics project examining an e-commerce business's sales performance, product portfolio, geographic distribution, and operational efficiency using transactional data from 2024–2025. The project translates raw sales records into actionable business insights through data profiling, data cleaning, exploratory analysis, and interactive dashboard development.
 
+## Tools Used
+Microsoft Excel  | Data Cleaning | PivotTables | Interactive Dashboard
+
+## Full Write-Up
+
+For a more detailed walkthrough, from data profiling and cleaning to analysis, findings, and recommendations, read the full project documentation on Notion: **[View the Notion write-up]([your-notion-link-here](https://app.notion.com/p/Orders-Dataset-Business-Performance-Analysis-40208dd46c3e80cea7ccff803bb14660?source=copy_link))**
+
 ## Datasets
 
 Both datasets are synthetic and were generated with ChatGPT for practice and portfolio purposes. They do not represent a real business.
@@ -20,22 +27,15 @@ Both datasets are synthetic and were generated with ChatGPT for practice and por
 - **Geographic Performance:** Which cities contribute the most to overall sales?
 - **Operational Performance:** How are orders distributed across fulfillment statuses, cancellations, and returns?
 - **Sales Channel Performance:** Which purchasing channels account for the largest share of transactions?
-- 
-## Main Findings
+  
+## Main Findings and Recommendations
 
-- **Growth:** Sales rose from ₱22.68M in 2024 to ₱24.54M in 2025 (about +8.2%).
-- **Product concentration:** Furniture made up 61.80% of sales, and the top five products accounted for about 70.9%.
-- **Top market:** Cebu City led with ₱9.05M, and the Cebu metro area (Cebu, Lapu-Lapu, Mandaue) is a major revenue source.
-- **Fulfillment:** 72.54% of orders were delivered, while cancelled and returned orders made up 8.35%.
-- **Channels:** Website and Mobile App together accounted for 59.67% of orders.
-
-## Tools Used
-
-- Excel (data cleaning, pivot tables, dashboard)
-Microsoft Excel  | Data Cleaning | PivotTables | Interactive Dashboard
+- **Revenue Concentration:** Furniture generates 61.35% of recognized sales. Diversify the product portfolio and monitor SKU-level profitability.
+- **Geographic Contribution:** Cebu City leads with ₱9.68M in sales. Strengthen established markets while evaluating expansion opportunities.
+- **Order Fulfillment:** 72.54% of orders were delivered. Investigate fulfillment bottlenecks, cancellations, and returns.
+- **Digital Channels:** Website and Mobile App account for 59.76% of orders. Optimize digital purchasing experiences and evaluate channel-level profitability.
 
 
 ## Contact
 
-GWYNETH P. SATIEMBRE
-Email: gwynethsatiembre@gmail.com
+GWYNETH P. SATIEMBRE | E-mail: gwynethsatiembre@gmail.com
